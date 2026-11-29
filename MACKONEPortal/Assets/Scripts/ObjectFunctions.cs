@@ -60,6 +60,9 @@ public class ObjectFunctions : MonoBehaviour
     //for the spline
     private SplineAnimate spline;
 
+    //for the animatic in mackstudio
+    private CountDownScript countdown;
+
     //for last cracks appearing 
     [SerializeField] private ConfirmEnableSpline confirmSpline;
 
@@ -406,6 +409,8 @@ public class ObjectFunctions : MonoBehaviour
         // and finálcracks ENter condition
         confirmSpline = GetComponent<ConfirmEnableSpline>();
         confirmSpline.hasConfirmedAnchorPos = false;
+
+        
 
         //Debug.Log("Everythings Resettt");
     }
