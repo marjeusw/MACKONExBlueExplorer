@@ -16566,7 +16566,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.4112697
+      value: 3.41127
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalPosition.y
@@ -16578,19 +16578,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.20055693
+      value: 0.2005571
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.04316682
+      value: -0.043166827
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.97727907
+      value: 0.977279
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.053285968
+      value: -0.053286016
       objectReference: {fileID: 0}
     - target: {fileID: 7681836574461405994, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -16662,9 +16662,9 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 512
   rollerCoaster: {fileID: 7329635122046453633}
-  portalOne: {fileID: 0}
-  portalTwo: {fileID: 0}
-  tracks: {fileID: 0}
+  portalOne: {fileID: 5262091178830149529}
+  portalTwo: {fileID: 5262091178830149529}
+  tracks: {fileID: 5262091178830149529}
   delayrc: 0.5
 --- !u!1 &7329635122046453633 stripped
 GameObject:

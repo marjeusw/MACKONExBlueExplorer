@@ -279,6 +279,16 @@ public class ObjectFunctions : MonoBehaviour
         firstOpenObjectActivated = true;
         finalCracksCoroutine = null;
 
+        if (CracksRollerCoaster != null)
+        {
+            spline = CracksRollerCoaster.GetComponent<SplineAnimate>();
+            if (spline != null)
+            {
+                spline.Restart(true);
+                spline.Play();
+            }
+        }
+
         //Debug.Log("cracks show up wee");
     }
 
@@ -389,9 +399,9 @@ public class ObjectFunctions : MonoBehaviour
         if (firstOpenObject != null)
         {
             //right here reset spline
-            spline = CracksRollerCoaster.GetComponent<SplineAnimate>(); //this would be better on before its setactive false
-            spline.Restart(true);
-            spline.Play();
+            //spline = CracksRollerCoaster.GetComponent<SplineAnimate>(); //this would be better on before its setactive false
+            //spline.Restart(true);
+            //spline.Play();
             firstOpenObject.SetActive(false);
         }
 
