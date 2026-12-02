@@ -53,14 +53,14 @@ public class CountDownScript : MonoBehaviour
     {
         if (objectToActivate != null)
         {
-            if (objectToDisable != null) objectToDisable.SetActive(false);
+            //if (objectToDisable != null) objectToDisable.SetActive(false);
             if (objectToActivate != null) objectToActivate.SetActive(true); //text appears
         }
     }
 
     public void ResetUI()
     {
-        if (objectToDisable != null) objectToDisable.SetActive(true);
+        //if (objectToDisable != null) objectToDisable.SetActive(true);
         if (objectToActivate != null) objectToActivate.SetActive(false);
     }
 
