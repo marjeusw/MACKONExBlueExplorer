@@ -1228,7 +1228,7 @@ Transform:
   m_GameObject: {fileID: 864266750580259982}
   serializedVersion: 2
   m_LocalRotation: {x: 0.22663017, y: 0.2892925, z: -0.09029866, w: 0.9256321}
-  m_LocalPosition: {x: 7.627, y: -1.391, z: 5.606}
+  m_LocalPosition: {x: 7.627, y: -1.608, z: 5.606}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12335,11 +12335,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
---- !u!1 &5729917320546752559 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8981713726823846257, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
-  m_PrefabInstance: {fileID: 3684424423191464286}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7244092638663799170 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6316751073751742684, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
@@ -12370,7 +12365,6 @@ MonoBehaviour:
   portalCrackOnPath: {fileID: 8872640973321853539}
   pathSpline: {fileID: 717830071061828585}
   splineAnimate: {fileID: 5431928879736207665}
-  Researcher: {fileID: 5729917320546752559}
 --- !u!1001 &3872801947789573074
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14907,43 +14901,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 10.116286
+      value: 10.2911005
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.1
+      value: -0.09081769
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 5.7104607
+      value: 6.017555
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.6404457
+      value: 0.6295272
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.09224748
+      value: -0.14958552
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.038700964
+      value: 0.10716199
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.76146036
+      value: -0.7548748
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -3.395
+      value: -1.521
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 10.976
+      value: 21.155
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 259.806
+      value: 259.36902
       objectReference: {fileID: 0}
     - target: {fileID: -7635826562936255635, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_CastShadows
