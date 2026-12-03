@@ -3538,7 +3538,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1649605641423545635}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 9a5d96efa8ac9154a899e6c964bf6792, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: d0f2ea1166388204fbe232ac05433081, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -7306,7 +7306,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &4140306298105759815
 Transform:
   m_ObjectHideFlags: 0
@@ -8791,7 +8791,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 2051120308429335045}
   light: {fileID: 2167192512974031748}
-  windowTime: 20
+  windowTime: 13
 --- !u!114 &2137722797653916106
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11725,6 +11725,7 @@ MonoBehaviour:
   videoObject: {fileID: 1649605641423545635}
   objectToActivate: {fileID: 8725170598237276333}
   objectToDisable: {fileID: 3982351013429462531}
+  textDelay: 9
 --- !u!1 &7712982587631200600
 GameObject:
   m_ObjectHideFlags: 0
@@ -12540,7 +12541,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2764641359678728866
 RectTransform:
   m_ObjectHideFlags: 0

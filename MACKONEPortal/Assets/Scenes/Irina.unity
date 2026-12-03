@@ -912,7 +912,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 5648876092418668986}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 95586948}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
   m_Name: 
@@ -1447,6 +1447,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MackStudios
       objectReference: {fileID: 0}
+    - target: {fileID: 3982351013429462531, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4502472845115632589, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.56
@@ -1491,14 +1495,26 @@ PrefabInstance:
       propertyPath: m_MaxSpeed
       value: 1.7415411
       objectReference: {fileID: 0}
+    - target: {fileID: 6148275061369154010, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+      propertyPath: windowTime
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 7871846783316388729, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8725170598237276333, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 9052522077265990763, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+      propertyPath: objectToDisable
+      value: 
+      objectReference: {fileID: 1385723803}
+    - target: {fileID: 9052522077265990763, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+      propertyPath: objectToActivate
+      value: 
+      objectReference: {fileID: 1959342364}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15101,6 +15117,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1478489123}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1385723803 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3982351013429462531, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+  m_PrefabInstance: {fileID: 244799985}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1387333802
 GameObject:
   m_ObjectHideFlags: 0
@@ -21439,6 +21460,11 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &1959342364 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8725170598237276333, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+  m_PrefabInstance: {fileID: 244799985}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1966243397
 GameObject:
   m_ObjectHideFlags: 0
@@ -23625,7 +23651,7 @@ PrefabInstance:
       objectReference: {fileID: 925774988}
     - target: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_Duration
@@ -23650,6 +23676,10 @@ PrefabInstance:
     - target: {fileID: 3848260121387882696, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_Layer
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 3848260121387882696, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4365570314243758204, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_Layer
