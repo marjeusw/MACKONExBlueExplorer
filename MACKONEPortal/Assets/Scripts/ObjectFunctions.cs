@@ -275,18 +275,35 @@ public class ObjectFunctions : MonoBehaviour
         //waits until Enter is Pressed (OnCOnfirmExecute is executed so the bool in it is set to true)
         yield return new WaitUntil(() => confirmSpline.hasConfirmedAnchorPos);
 
-        firstOpenObject.SetActive(true);
+
+        //prevents splineanimate from running and throwing nan errors (cause tracks don't exist yet)
+        if (CracksRollerCoaster != null)
+        {
+            CracksRollerCoaster.SetActive(false);
+        }
+
+        firstOpenObject.SetActive(true); //turns on last cracks -> wakes up pointer obj so it can generate spline
         firstOpenObjectActivated = true;
         finalCracksCoroutine = null;
 
-        yield return null;
+        //yield return null;
 
         if (CracksRollerCoaster != null)
         {
             spline = CracksRollerCoaster.GetComponent<SplineAnimate>();
+            if (spline != null && spline.Container != null)
+            {
+                //waits until spline has length so track valid before going to splineanimate (otherwise error)
+                yield return new WaitUntil(() => spline.Container.Spline != null && spline.Container.Spline.Count >= 2 && spline.Container.CalculateLength() > 0.01f);
+                
+            }
+
+            CracksRollerCoaster.SetActive(true); 
+            yield return null;
+
             if (spline != null)
             {
-                spline.Restart(true);
+                spline.NormalizedTime = 0f; //these 2 because this rollercoaster in final cracks is looping instead of being turned off
                 spline.Play();
             }
         } //was for when it didn't loop
