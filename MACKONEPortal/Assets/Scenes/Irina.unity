@@ -11788,7 +11788,7 @@ MonoBehaviour:
   spawnedUseGravity: 0
   spawnedIsKinematic: 1
   spawnParent: {fileID: 0}
-  enableKeyboardShortcuts: 1
+  enableKeyboardShortcuts: 0
   refreshKey: 114
   spawnKey: 115
   loadedUuids: []
