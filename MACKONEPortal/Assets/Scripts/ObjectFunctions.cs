@@ -279,6 +279,8 @@ public class ObjectFunctions : MonoBehaviour
         firstOpenObjectActivated = true;
         finalCracksCoroutine = null;
 
+        yield return null;
+
         if (CracksRollerCoaster != null)
         {
             spline = CracksRollerCoaster.GetComponent<SplineAnimate>();
@@ -287,7 +289,7 @@ public class ObjectFunctions : MonoBehaviour
                 spline.Restart(true);
                 spline.Play();
             }
-        }
+        } //was for when it didn't loop
 
         //Debug.Log("cracks show up wee");
     }
