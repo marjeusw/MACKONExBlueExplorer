@@ -23103,6 +23103,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1989494497869865320, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4840119680281346896, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 29696540445855969, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
 --- !u!1 &2108590947
 GameObject:
