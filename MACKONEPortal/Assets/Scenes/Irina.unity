@@ -11282,7 +11282,7 @@ MeshRenderer:
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!33 &925774993
 MeshFilter:
-  m_ObjectHideFlags: 8
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -12353,6 +12353,10 @@ PrefabInstance:
       propertyPath: windowAudio
       value: 
       objectReference: {fileID: 1246720089}
+    - target: {fileID: 982137051797368881, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1182339414871409348, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -12463,6 +12467,12 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 8155615288851540475, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 1127947885117329509, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: a893c1c9e62620c409d20323100e9473, type: 3}
@@ -23085,6 +23095,12 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 1989494497869865320, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4840119680281346896, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 29696540445855969, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
