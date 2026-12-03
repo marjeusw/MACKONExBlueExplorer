@@ -15,6 +15,7 @@ public class ResearcherBehaviour : MonoBehaviour
     public Transform portalCrackOnPath;
     public SplineContainer pathSpline;
     public SplineAnimate splineAnimate;
+    private bool firstTimeBlocker = true;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -47,6 +48,7 @@ public class ResearcherBehaviour : MonoBehaviour
         splineAnimate.Container = pathSpline;
         splineAnimate.Restart(true);
         splineAnimate.Play();
+        firstTimeBlocker = false;
     }
 
     public void WalkBehaviour()
