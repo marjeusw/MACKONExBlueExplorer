@@ -2889,6 +2889,11 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!4 &344472459 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7447838642035217603, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
+  m_PrefabInstance: {fileID: 1724588913666090516}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &345474787
 GameObject:
   m_ObjectHideFlags: 0
@@ -6982,6 +6987,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1772985287}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &770737639 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2882364875783315842, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+  m_PrefabInstance: {fileID: 2094992569}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &775665201
 GameObject:
   m_ObjectHideFlags: 0
@@ -14331,6 +14341,11 @@ MonoBehaviour:
   plusHeight: 0.07
   minusHeight: -0.03
   movementSpeed: 0.04
+--- !u!4 &1296513702 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 392688952885797925, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+  m_PrefabInstance: {fileID: 244799985}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1303465796
 GameObject:
   m_ObjectHideFlags: 0
@@ -16994,6 +17009,11 @@ SkinnedMeshRenderer:
     m_Center: {x: 0.03454852, y: 0.0005114786, z: 0.00007304177}
     m_Extent: {x: 0.0009967163, y: 0.0020704702, z: 0.004453361}
   m_DirtyAABB: 0
+--- !u!4 &1572217968 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1062111143490612756, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+  m_PrefabInstance: {fileID: 1052214961}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1581641426
 GameObject:
   m_ObjectHideFlags: 0
@@ -20418,6 +20438,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1910789935}
+  - component: {fileID: 1910789936}
   - component: {fileID: 1910789934}
   - component: {fileID: 1910789933}
   - component: {fileID: 1910789932}
@@ -20593,6 +20614,22 @@ Transform:
   - {fileID: 513587169}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1910789936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910789930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3aecacde4b4a474cb15a28158b2709a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DebugCameraLookAtWindows
+  next: {fileID: 344472459}
+  emotioneers: {fileID: 770737639}
+  magic: {fileID: 1572217968}
+  studios: {fileID: 1296513702}
 --- !u!1 &1911479225
 GameObject:
   m_ObjectHideFlags: 0
