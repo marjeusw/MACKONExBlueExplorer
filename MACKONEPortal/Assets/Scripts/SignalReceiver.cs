@@ -6,7 +6,8 @@ using UnityEngine.Events;
 public class SignalReceiver : MonoBehaviour
 {
    [SerializeField] private SignalChannel _channel;
-    
+    public SignalChannel Channel => _channel; //gotta have it for other script to check channel
+
     public UnityEvent Response = new();
 
     private void OnEnable()

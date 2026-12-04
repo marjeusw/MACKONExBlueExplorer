@@ -44,11 +44,7 @@ public class ObjectFunctions : MonoBehaviour
     public GameObject rcObject3;
     public GameObject rcObject4;
 
-    //fir the animate spline reset
-    //public GameObject sObject1; //roller coaster parents with splines on them /that we don't want to turn off completely which is why we ref them only for the spline functions)
-    //public GameObject sObject2;
-    //public GameObject sObject3;
-    //public GameObject sObject4;
+   
 
     [SerializeField] private float rcDelay = 7.0f;
 
@@ -61,10 +57,12 @@ public class ObjectFunctions : MonoBehaviour
     private SplineAnimate spline;
 
     //for the animatic in mackstudio
-    private CountDownScript countdown;
+    private CountDownScript countdown; //don't need anymore since firstcracks just loop
 
     //for last cracks appearing 
     [SerializeField] private ConfirmEnableSpline confirmSpline;
+
+    public GameObject ambientAudio; //for turning off when windows open
 
 
 
@@ -204,6 +202,8 @@ public class ObjectFunctions : MonoBehaviour
     {
         yield return new WaitForSeconds(openDelay);
         windowAudio.Play();
+        //disable ambient audio source
+        ambientAudio.SetActive(false);
     } 
 
     //unlocks studio switching when window closes
@@ -346,7 +346,7 @@ public class ObjectFunctions : MonoBehaviour
     //    }
     //}
 
-
+   
 
 
 
@@ -439,7 +439,8 @@ public class ObjectFunctions : MonoBehaviour
         confirmSpline = GetComponent<ConfirmEnableSpline>();
         confirmSpline.hasConfirmedAnchorPos = false;
 
-        
+        //set amient back to true
+        ambientAudio.SetActive(true);
 
         //Debug.Log("Everythings Resettt");
     }

@@ -12335,11 +12335,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
---- !u!1 &5729917320546752559 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8981713726823846257, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
-  m_PrefabInstance: {fileID: 3684424423191464286}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7244092638663799170 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6316751073751742684, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
@@ -12370,7 +12365,6 @@ MonoBehaviour:
   portalCrackOnPath: {fileID: 8872640973321853539}
   pathSpline: {fileID: 717830071061828585}
   splineAnimate: {fileID: 5431928879736207665}
-  Researcher: {fileID: 5729917320546752559}
 --- !u!1001 &3872801947789573074
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12731,8 +12725,113 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 262451d194ea5e641a9fcb1308d5c031, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4585613690778914203}
   m_SourcePrefab: {fileID: 100100000, guid: 262451d194ea5e641a9fcb1308d5c031, type: 3}
+--- !u!1 &3556605021154920835 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 262451d194ea5e641a9fcb1308d5c031, type: 3}
+  m_PrefabInstance: {fileID: 4439125080089457874}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &4585613690778914203
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3556605021154920835}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 748bdb2b0c1e0ca418a093e0f5b80507, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 15.533099
+  MaxDistance: 481
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &4183925146416780089 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 262451d194ea5e641a9fcb1308d5c031, type: 3}
@@ -13857,7 +13956,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 362f173ecc8dd3047a8093f367392e3f, type: 3}
+  m_Resource: {fileID: 8300000, guid: dc6e1f1df8b1044408aa4ff2a0844f13, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.223
   m_Pitch: 1

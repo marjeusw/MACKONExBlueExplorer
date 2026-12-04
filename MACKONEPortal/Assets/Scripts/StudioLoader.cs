@@ -20,6 +20,7 @@ public class StudioLoader : MonoBehaviour
 
     private bool studioActivated = false; //to keep the sound from playing when window is already opened
 
+
     private void Start()
     {
         doorBehaviour = GetComponent<DoorGazeBehaviour>();
@@ -100,6 +101,8 @@ public class StudioLoader : MonoBehaviour
         {
 
             windowAudio.Play();
+            //enable ambient audio source
+            objectManager.ambientAudio.SetActive(true);
         }
     }
 

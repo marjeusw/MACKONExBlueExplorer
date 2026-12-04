@@ -6,6 +6,7 @@ using UnityEngine.EventSystems;
 public class RaycastGazeInteractor : MonoBehaviour
 {
     LayerMask layerMask;
+    LayerMask portalMask;
 
     //for the 2 sec timer
     public float gazeTime = 2f;
@@ -20,6 +21,11 @@ public class RaycastGazeInteractor : MonoBehaviour
     [SerializeField] private SignalChannel Door3Channel;
     [SerializeField] private SignalChannel Door4Channel;
 
+
+    //for just the final cracks sound
+    [SerializeField] private SignalChannel FinalCracksChannel;
+
+    bool crackAudioCalled = false;
 
     // --------- NEW KRISI ADDITION ----------
 
@@ -39,6 +45,7 @@ public class RaycastGazeInteractor : MonoBehaviour
     void Awake()
     {
         layerMask = LayerMask.GetMask("Doors");
+        portalMask = LayerMask.GetMask("PortalMask");
     }
 
      void FixedUpdate()
@@ -46,8 +53,9 @@ public class RaycastGazeInteractor : MonoBehaviour
         CheckRaycast();
 
         //--------NEW KRISI ADDITION---------
-        CheckPhotoFrames(); 
+        CheckPhotoFrames();
 
+        CheckForFinalCrack();
     }
 
     public void CheckRaycast() //made it public so we can reference it easier (no idea if we need to tho)
@@ -183,6 +191,42 @@ public class RaycastGazeInteractor : MonoBehaviour
         //}
     }
 
+
+    public void CheckForFinalCrack()
+    {
+        RaycastHit hithit;
+        // Does the ray intersect any objects excluding the player layer
+        if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hithit, Mathf.Infinity, portalMask))
+        {
+            Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hithit.distance, Color.red);
+
+
+            //checks if hit object has signal receiver
+            SignalReceiver crack = hithit.collider.GetComponentInParent<SignalReceiver>();
+
+            if (crack != null && crack.Channel == FinalCracksChannel)
+            {
+                if (!crackAudioCalled)
+                {
+                    //call audio (play)
+                    crack.OnReceive();
+                    crackAudioCalled = true;
+
+                }
+            }
+            else
+            {
+                crackAudioCalled = false;
+            }
+        }
+        else
+        {
+            //resets when looking away so can trigger again next time
+            crackAudioCalled = false;
+        }
+        
+        
+    }
 }
 
 
