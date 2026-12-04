@@ -1536,7 +1536,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &8339305634364005825
 Transform:
   m_ObjectHideFlags: 0
@@ -1632,6 +1632,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorGazeBehaviour
   isClosed: 0
   secondsUntilDoorClose: 2
+  lightParent: {fileID: 0}
+  light: {fileID: 0}
+  windowTime: 13
 --- !u!114 &5658532203032483648
 MonoBehaviour:
   m_ObjectHideFlags: 0
