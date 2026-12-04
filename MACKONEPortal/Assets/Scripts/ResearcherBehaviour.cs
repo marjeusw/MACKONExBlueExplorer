@@ -22,7 +22,8 @@ public class ResearcherBehaviour : MonoBehaviour
     {
         originalPosition = this.transform.position;
         originalRotation = this.transform.rotation;
-        researcherAnimator.SetBool("isInStartPosition", true);
+        // researcherAnimator.SetBool("isInStartPosition", true);
+        IdleBehaviour();
     }
 
     public void IdleBehaviour()
@@ -35,7 +36,7 @@ public class ResearcherBehaviour : MonoBehaviour
 
     public void JumpBehaviour()
     {
-        this.transform.position = researcherJumpStart.position;
+        // this.transform.position = researcherJumpStart.position;
         researcherAnimator.SetBool("isInStartPosition", true);
         StartCoroutine(JumpCoroutine());
     }
@@ -44,7 +45,7 @@ public class ResearcherBehaviour : MonoBehaviour
     {
         researcherAnimator.SetBool("isInStartPosition", false);
         researcherAnimator.SetBool("hasHitBottom", true);
-        //this.transform.position = originalPosition;
+        this.transform.position = portalCrackOnPath.position;
         splineAnimate.Container = pathSpline;
         splineAnimate.Restart(true);
         splineAnimate.Play();
@@ -73,33 +74,28 @@ public class ResearcherBehaviour : MonoBehaviour
             timer += Time.deltaTime;
             yield return null;
         }
+        this.transform.position = targetLocation;
+        this.transform.rotation = targetRotation;
 
         JumpBehaviour();
     }
 
     IEnumerator JumpCoroutine()
     {
-        //yield on a new YieldInstruction that waits for jumping animation.
-        yield return new WaitForSeconds(1.4f);
+        // If animation is configured to have exit time, put that duration here.
+        // yield return new WaitForSeconds(1.0f);
 
-        // move the rest of the distance towards the collider
-        Vector3 researcherRootOffsetDuringJump = new Vector3(0f,0.094f,3.12f);
-        Vector3 contactLocation = this.transform.position;
-        Vector3 targetLocation = crackBottom.position/* + researcherRootOffsetDuringJump*/; // TODO: Fix his offset during jump so that he actually targets the collider
+        float idleToJumpAnimationTransitionDuration = 0.25f;
+        Vector3 enterPosition = this.transform.position;
+        Vector3 endPosition = enterPosition + Vector3.down;
+
         float timer = 0f;
-        float transitionDuration = 0.5f; //<- This is where you make him fall faster / slower
-        while (timer < transitionDuration)
+        while (timer < idleToJumpAnimationTransitionDuration)
         {
-            this.transform.position = Vector3.Lerp(contactLocation, targetLocation, timer / transitionDuration);
+            this.transform.position = Vector3.Lerp(enterPosition, endPosition, timer / idleToJumpAnimationTransitionDuration);
             timer += Time.deltaTime;
             yield return null;
         }
-        // transform.position = Vector3.MoveTowards(transform.position, targetLocation, 0.2f); // Movement-Speed based alternative to the while loop
+        this.transform.position = endPosition;
     }
-
-    // void OnDrawGizmos()
-    // {
-    //     Gizmos.color = Color.red;
-    //     Gizmos.DrawSphere(crackBottom.position, 0.5f);
-    // }
 }
