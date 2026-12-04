@@ -59,6 +59,10 @@ public class StudioLoader : MonoBehaviour
 
     public void ActivateStudio()
     {
+        if (DoorGazeBehaviour.windowsLocked) //just to make sure no sounds are played or something when the final cracks appeared
+        {
+            return;
+        }
         
         if (objectManager == null)
         {

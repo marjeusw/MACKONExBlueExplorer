@@ -22,6 +22,9 @@ public class DoorGazeBehaviour : MonoBehaviour
 
     private static DoorGazeBehaviour currentlyOpenDoor; //variable shared by all instances of the scripts to keep track of the opened doors 
 
+    //for the final cracks turn off windows stuff
+    public static bool windowsLocked = false;
+
 
     private void Start()
     {
@@ -81,6 +84,10 @@ public class DoorGazeBehaviour : MonoBehaviour
 
     public void Open()
     {
+        if (windowsLocked)
+        {
+            return;
+        }
         //to prevent the timer from resetting every time the windows looked at
         if (!isClosed)
         {
@@ -190,6 +197,8 @@ public class DoorGazeBehaviour : MonoBehaviour
 
     public void ResetWindowState()
     {
+        windowsLocked = false; //for the final cracks lock windows
+
         StopAllCoroutines(); //no delayed animations and stuffs
 
         //resets window logic
