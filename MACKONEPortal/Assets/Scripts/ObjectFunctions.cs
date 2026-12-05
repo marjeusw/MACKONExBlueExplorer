@@ -64,6 +64,9 @@ public class ObjectFunctions : MonoBehaviour
 
     public GameObject ambientAudio; //for turning off when windows open
 
+    //to reset researcherspline
+    private ResearcherBehaviour researcher;
+
 
 
     private void Awake()
@@ -131,9 +134,18 @@ public class ObjectFunctions : MonoBehaviour
     }
 
 
-   
+   public void RegisterResearcher(ResearcherBehaviour newResearcher)
+    {
+        researcher = newResearcher;
+    }
 
-    
+    private void ResetResearcher()
+    {
+      if (researcher != null && researcher.gameObject.activeInHierarchy)
+        {
+            researcher.ResetToTeleportState();
+        }
+    }
 
 
     public void ShowStudio(int studioNumber, AudioSource windowAudio)
@@ -163,6 +175,8 @@ public class ObjectFunctions : MonoBehaviour
             StartCoroutine(OpeningWindowSoundDelay(windowAudio)); //gotta delay sound so it doesn't drive me mad
             
         }
+
+        ResetResearcher(); //resets the researcher right before turning off the studios
 
         //turns off all studios first
         if (Studio1 != null) Studio1.SetActive(false);
@@ -398,6 +412,9 @@ public class ObjectFunctions : MonoBehaviour
         openStudioNumber = -1;
         currentStudio = 1;
 
+        ResetResearcher(); //gotta reset him here so animation works again when turning on the window
+
+
         //all studios turn off
         if (Studio1 != null) Studio1.SetActive(false);
         if (Studio2 != null) Studio2.SetActive(false);
@@ -410,6 +427,7 @@ public class ObjectFunctions : MonoBehaviour
             StopCoroutine(rcDelayCoroutine);
             rcDelayCoroutine = null;
         }
+
 
         //turns off all the rollercoasters in the windows so they wait for delay after reset
         if (rcObject1 != null) rcObject1.SetActive(false);

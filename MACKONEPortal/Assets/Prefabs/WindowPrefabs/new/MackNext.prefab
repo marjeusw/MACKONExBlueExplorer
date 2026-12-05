@@ -4633,6 +4633,7 @@ MonoBehaviour:
   rollerCoasterObject: {fileID: 6880925266539578360}
   windowAudio: {fileID: 2255609932734274476}
   closingSoundDelay: 0
+  researcher: {fileID: 8666678462018146692}
 --- !u!82 &2255609932734274476
 AudioSource:
   m_ObjectHideFlags: 0
@@ -12275,6 +12276,10 @@ PrefabInstance:
     - target: {fileID: 8665949279728529519, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
       propertyPath: m_MaxSpeed
       value: 4.1922092
+      objectReference: {fileID: 0}
+    - target: {fileID: 8665949279728529519, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8697251620475100138, guid: e6bb1181ed9a0324f97e655904b79f68, type: 3}
       propertyPath: m_Layer

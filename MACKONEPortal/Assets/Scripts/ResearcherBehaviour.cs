@@ -17,12 +17,17 @@ public class ResearcherBehaviour : MonoBehaviour
     public SplineAnimate splineAnimate;
     private bool firstTimeBlocker = true;
 
+    //marje smol edit
+    private bool hasStarted = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         originalPosition = this.transform.position;
         originalRotation = this.transform.rotation;
         // researcherAnimator.SetBool("isInStartPosition", true);
+        hasStarted = true;
+
         IdleBehaviour();
     }
 
@@ -98,4 +103,41 @@ public class ResearcherBehaviour : MonoBehaviour
         }
         this.transform.position = endPosition;
     }
+
+   
+    //marje smol edit so it works after resetting
+    public void ResetToTeleportState() //cause it works again right after the researcher teleports
+    {
+        StopAllCoroutines();
+
+        if (researcherAnimator != null)
+        {
+            researcherAnimator.Rebind();
+
+            //to go into walking state
+            researcherAnimator.SetBool("isInStartPosition", false);
+            researcherAnimator.SetBool("hasHitBottom", false);
+            researcherAnimator.SetBool("hasBeenTeleported", true);
+
+            researcherAnimator.Play("Researcher_Walking1", 0, 0f);
+            researcherAnimator.Update(0f);
+        }
+
+        //starts spline movement
+        this.transform.position = portalCrackOnPath.position;
+        splineAnimate.Container = pathSpline;
+        splineAnimate.Restart(true);
+        splineAnimate.Play();
+        firstTimeBlocker = false;
+
+    }
+
+    private void OnEnable()
+    {
+        if (hasStarted)
+        {
+            ResetToTeleportState();
+        }
+    }
+
 }

@@ -20,6 +20,9 @@ public class StudioLoader : MonoBehaviour
 
     private bool studioActivated = false; //to keep the sound from playing when window is already opened
 
+    //to fix researcher
+    [SerializeField] private ResearcherBehaviour researcher;
+
 
     private void Start()
     {
@@ -40,7 +43,13 @@ public class StudioLoader : MonoBehaviour
             return;
         }
 
-       //the meat of the stuff (just calling the function in object manager)
+        if (researcher != null)
+        {
+            objectManager.RegisterResearcher(researcher);
+        }
+        
+
+        //the meat of the stuff (just calling the function in object manager)
         objectManager.RegisterStudio(studioNumber, studioObject, rollerCoasterObject, /*splineObject,*/ windowAudio); //all the stuff being referenced to object manager in here
 
         //same for the windows (for reset button)
