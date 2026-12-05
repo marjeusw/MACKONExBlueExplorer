@@ -295,7 +295,7 @@ public class ObjectFunctions : MonoBehaviour
             if (door != null)
             {
                 //uncomment if we want the windows to be disabled when cracks appear
-                //door.ShrinkAndDisableWindow();
+                door.ShrinkAndDisableWindow();
             }
         }
         
