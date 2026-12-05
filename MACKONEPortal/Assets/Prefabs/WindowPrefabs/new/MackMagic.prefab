@@ -3843,6 +3843,9 @@ MonoBehaviour:
   lightParent: {fileID: 8682451896796523788}
   light: {fileID: 5144561358278330258}
   windowTime: 13
+  windowGrowAnimator: {fileID: 7457871681620905310}
+  windowRootObject: {fileID: 5340457713072322917}
+  shrinkAnimationDuration: 1
 --- !u!114 &4280903756334298029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9903,6 +9906,7 @@ GameObject:
   - component: {fileID: 9119289080164119502}
   - component: {fileID: 2655880337526990745}
   - component: {fileID: 4954686993380638059}
+  - component: {fileID: 7457871681620905310}
   m_Layer: 0
   m_Name: MackMagic
   m_TagString: Untagged
@@ -10003,6 +10007,28 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.35920215, y: 2.3611755, z: 2.4405289}
   m_Center: {x: -0.006769061, y: 1.7999513, z: -0.018791199}
+--- !u!95 &7457871681620905310
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5340457713072322917}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 38be55ec991139444a12f19aa5741f54, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &5357547851396583197
 GameObject:
   m_ObjectHideFlags: 0

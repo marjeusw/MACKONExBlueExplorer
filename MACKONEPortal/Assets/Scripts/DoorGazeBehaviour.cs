@@ -25,6 +25,12 @@ public class DoorGazeBehaviour : MonoBehaviour
     //for the final cracks turn off windows stuff
     public static bool windowsLocked = false;
 
+    //forwindows growing and shrinking anim
+    [Header("WindowGrowShrink settings")]
+    [SerializeField] private Animator windowGrowAnimator;
+    [SerializeField] private GameObject windowRootObject;
+    [SerializeField] private float shrinkAnimationDuration = 1.0f; //duration of bigtotiny
+
 
     private void Start()
     {
@@ -53,6 +59,25 @@ public class DoorGazeBehaviour : MonoBehaviour
                 Close();
             }
         }
+    }
+
+    public void ShrinkAndDisableWindow()
+    {
+        if (windowGrowAnimator != null)
+        {
+            windowGrowAnimator.SetBool("Shrink", true);
+        }
+
+        if (windowRootObject != null)
+        {
+            StartCoroutine(DisableWindowAfterShrink());
+        }
+    }
+
+    private IEnumerator DisableWindowAfterShrink()
+    {
+        yield return new WaitForSeconds(shrinkAnimationDuration);
+        windowRootObject.SetActive(false);
     }
 
     
@@ -201,6 +226,14 @@ public class DoorGazeBehaviour : MonoBehaviour
 
         StopAllCoroutines(); //no delayed animations and stuffs
 
+        //for the grow window animation enable window prefab again and reset animator
+        if (windowRootObject != null)
+        {
+            windowRootObject.SetActive(true);
+        }
+
+       
+
         //resets window logic
         isClosed = true;
         secondsUntilDoorClose = 0f;
@@ -218,6 +251,14 @@ public class DoorGazeBehaviour : MonoBehaviour
                 animator.Play("new_ShuttersIdle", 0, 0f); //NEEDS NAME OF THE ANIMATION but snaps it directly to idle
                 animator.Update(0f); //tells animator to evaluate immediately instead of waiting for next frame (hopefully fixes the window staying open after reset)
             }
+        }
+
+        //still for window grow anim buut gotta have it after shutter anim so they don't bug out
+        if (windowGrowAnimator != null)
+        {
+            windowGrowAnimator.SetBool("Shrink", false);
+            windowGrowAnimator.Play("windowtinytobig", 0, 0f);
+            windowGrowAnimator.Update(0f);
         }
 
         //turns glow back on

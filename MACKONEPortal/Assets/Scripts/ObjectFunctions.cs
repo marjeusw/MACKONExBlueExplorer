@@ -289,6 +289,16 @@ public class ObjectFunctions : MonoBehaviour
 
         firstOpenObject.SetActive(true); //turns on last cracks -> wakes up pointer obj so it can generate spline
         DoorGazeBehaviour.windowsLocked = true; //locks all windows from opening
+
+        foreach (DoorGazeBehaviour door in allWindows) //for the animation grow thingy of the windows
+        {
+            if (door != null)
+            {
+                //uncomment if we want the windows to be disabled when cracks appear
+                //door.ShrinkAndDisableWindow();
+            }
+        }
+        
         firstOpenObjectActivated = true;
         finalCracksCoroutine = null;
 

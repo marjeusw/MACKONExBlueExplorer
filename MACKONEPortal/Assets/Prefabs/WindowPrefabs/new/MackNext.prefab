@@ -4320,6 +4320,7 @@ GameObject:
   - component: {fileID: 4134425294806853748}
   - component: {fileID: 763799322032114846}
   - component: {fileID: 55615064607677218}
+  - component: {fileID: 4103043400140970618}
   m_Layer: 0
   m_Name: MackNext
   m_TagString: Untagged
@@ -4419,6 +4420,28 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.33962956, y: 2.382985, z: 2.5178854}
   m_Center: {x: -0.013445981, y: 1.7792645, z: 0.025291204}
+--- !u!95 &4103043400140970618
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4613230733707176998}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 38be55ec991139444a12f19aa5741f54, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &4727270588069105260
 GameObject:
   m_ObjectHideFlags: 0
@@ -4507,6 +4530,9 @@ MonoBehaviour:
   lightParent: {fileID: 2780642955298666817}
   light: {fileID: 221121441170462841}
   windowTime: 13
+  windowGrowAnimator: {fileID: 4103043400140970618}
+  windowRootObject: {fileID: 4613230733707176998}
+  shrinkAnimationDuration: 1
 --- !u!114 &1155468367517835224
 MonoBehaviour:
   m_ObjectHideFlags: 0
