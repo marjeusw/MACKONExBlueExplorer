@@ -66,6 +66,11 @@ public class ObjectFunctions : MonoBehaviour
 
 
 
+    private void Awake()
+    {
+        DoorGazeBehaviour.windowsLocked = false;
+    }
+
 
     //registers the windows for the reset button (same idea as the registerstudio to get the reference of each window)
     public void RegisterWindow(DoorGazeBehaviour door)
