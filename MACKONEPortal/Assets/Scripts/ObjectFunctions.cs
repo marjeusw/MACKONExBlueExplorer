@@ -60,7 +60,7 @@ public class ObjectFunctions : MonoBehaviour
     private CountDownScript countdown; //don't need anymore since firstcracks just loop
 
     //for last cracks appearing 
-    [SerializeField] private ConfirmEnableSpline confirmSpline;
+    [SerializeField] private Pointer pointerScript;
 
     public GameObject ambientAudio; //for turning off when windows open
 
@@ -274,10 +274,10 @@ public class ObjectFunctions : MonoBehaviour
     {
         yield return new WaitForSeconds(finalCracksDelay);
 
-        confirmSpline = GetComponent<ConfirmEnableSpline>();
+        
 
 
-        if (firstOpenObject == null || confirmSpline == null)
+        if (firstOpenObject == null)
         {
             //in case its missing the references
             finalCracksCoroutine = null;
@@ -285,14 +285,20 @@ public class ObjectFunctions : MonoBehaviour
 
         }
 
-        if (confirmSpline.hasConfirmedAnchorPos == false)
+        //enables pointer script automatically instead of waiting for press enter
+        if (pointerScript != null)
         {
-            Debug.LogError("Gotta press ENter firsttt");
-
+            pointerScript.enabled = true;
         }
 
-        //waits until Enter is Pressed (OnCOnfirmExecute is executed so the bool in it is set to true)
-        yield return new WaitUntil(() => confirmSpline.hasConfirmedAnchorPos);
+        //if (confirmSpline.hasConfirmedAnchorPos == false)
+        //{
+        //    Debug.LogError("Gotta press ENter firsttt");
+
+        //}
+
+        ////waits until Enter is Pressed (OnCOnfirmExecute is executed so the bool in it is set to true)
+        //yield return new WaitUntil(() => confirmSpline.hasConfirmedAnchorPos);
 
 
         //prevents splineanimate from running and throwing nan errors (cause tracks don't exist yet)
@@ -316,7 +322,6 @@ public class ObjectFunctions : MonoBehaviour
         firstOpenObjectActivated = true;
         finalCracksCoroutine = null;
 
-        //yield return null;
 
         if (CracksRollerCoaster != null)
         {
@@ -470,8 +475,10 @@ public class ObjectFunctions : MonoBehaviour
         //resets rollercoastzer
         ResetRollerCoaster();
         // and finálcracks ENter condition
-        confirmSpline = GetComponent<ConfirmEnableSpline>();
-        confirmSpline.hasConfirmedAnchorPos = false;
+        if (pointerScript != null)
+        {
+            pointerScript.enabled = false;
+        }
 
         //set amient back to true
         ambientAudio.SetActive(true);

@@ -16741,7 +16741,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d866e2ae27daeb649bd90429441ef674, type: 3}
+  m_Resource: {fileID: 8300000, guid: 6d0bf1b5ad690294fab05a1803f8b920, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -18214,7 +18214,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1651583459}
   - component: {fileID: 1651583460}
-  - component: {fileID: 1651583461}
   m_Layer: 0
   m_Name: ObjectManager
   m_TagString: Untagged
@@ -18266,22 +18265,8 @@ MonoBehaviour:
   rcObject3: {fileID: 0}
   rcObject4: {fileID: 0}
   rcDelay: 7
-  confirmSpline: {fileID: 1651583461}
+  pointerScript: {fileID: 925774989}
   ambientAudio: {fileID: 927707874}
---- !u!114 &1651583461
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1651583458}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73b690d087be94f4ebf144db5f6a2eb0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ConfirmEnableSpline
-  myPointerScript: {fileID: 925774989}
-  hasConfirmedAnchorPos: 0
 --- !u!1 &1659202445
 GameObject:
   m_ObjectHideFlags: 0
@@ -19003,28 +18988,6 @@ MonoBehaviour:
         - m_Target: {fileID: 1651583460}
           m_TargetAssemblyTypeName: ObjectFunctions, Assembly-CSharp
           m_MethodName: ResetEverything
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - Title: CONFIRM_UI
-    Button: 16842752
-    ButtonMode: 0
-    InputActionReference: {fileID: -7119265483176829947, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-    CallbackWithContext:
-      m_PersistentCalls:
-        m_Calls: []
-    Callback:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1651583461}
-          m_TargetAssemblyTypeName: ConfirmEnableSpline, Assembly-CSharp
-          m_MethodName: OnConfirmExecute
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
