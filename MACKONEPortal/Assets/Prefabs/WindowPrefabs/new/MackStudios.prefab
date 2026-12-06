@@ -11286,12 +11286,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4434157020735995338, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
       propertyPath: m_Radius
-      value: 0.18
+      value: 0.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 4434157020735995338, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
+      propertyPath: m_SegmentsPerUnit
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 6213341271341930076, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
+      objectReference: {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
     - target: {fileID: 6708010577594877090, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
       propertyPath: m_Layer
       value: 9

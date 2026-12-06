@@ -7454,7 +7454,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
+  - {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7496,9 +7496,9 @@ MonoBehaviour:
   m_RebuildFrequency: 30
   m_UpdateColliders: 1
   m_Sides: 8
-  m_SegmentsPerUnit: 4
+  m_SegmentsPerUnit: 7
   m_Capped: 0
-  m_Radius: 0.18
+  m_Radius: 0.98
   m_Range: {x: 0, y: 1}
   m_FlipNormals: 0
   m_Shape:
@@ -15906,7 +15906,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8026267087627058038, guid: 9cfb98f6a37f972449b5a833c3b8da06, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

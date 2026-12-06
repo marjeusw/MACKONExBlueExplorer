@@ -14950,7 +14950,7 @@ PrefabInstance:
     - target: {fileID: 3192964704896924798, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
+      objectReference: {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
     - target: {fileID: 3363841362132437231, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       propertyPath: m_Layer
       value: 9
@@ -15513,7 +15513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9075710386720136381, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       propertyPath: m_Radius
-      value: 0.18
+      value: 0.98
       objectReference: {fileID: 0}
     - target: {fileID: 9075710386720136381, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       propertyPath: m_Range.x
@@ -15522,6 +15522,10 @@ PrefabInstance:
     - target: {fileID: 9075710386720136381, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       propertyPath: m_Range.y
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9075710386720136381, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
+      propertyPath: m_SegmentsPerUnit
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
