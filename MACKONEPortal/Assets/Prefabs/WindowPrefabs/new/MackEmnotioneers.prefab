@@ -7454,7 +7454,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
+  - {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7496,9 +7496,9 @@ MonoBehaviour:
   m_RebuildFrequency: 30
   m_UpdateColliders: 1
   m_Sides: 8
-  m_SegmentsPerUnit: 7
+  m_SegmentsPerUnit: 4
   m_Capped: 0
-  m_Radius: 0.98
+  m_Radius: 0.19
   m_Range: {x: 0, y: 1}
   m_FlipNormals: 0
   m_Shape:
@@ -16114,27 +16114,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5681203
+      value: 0.0014463516
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.26471108
+      value: 0.0006739159
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.5985104
+      value: 0.0015237202
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.2449
+      value: 1.2691
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.511
+      value: -4.5934
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.4603
+      value: -1.3871
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_LocalRotation.w
@@ -16245,7 +16245,7 @@ Animator:
   m_GameObject: {fileID: 4016628203472971053}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 6b500b27964c6d94f81a82d2a739e871, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
