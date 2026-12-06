@@ -15,6 +15,7 @@ public class ResearcherBehaviour : MonoBehaviour
     public Transform portalCrackOnPath;
     public SplineContainer pathSpline;
     public SplineAnimate splineAnimate;
+    public GameObject [] LineRenderers;
     private bool firstTimeBlocker = true;
 
     //marje smol edit
@@ -66,6 +67,7 @@ public class ResearcherBehaviour : MonoBehaviour
     IEnumerator IdleCoroutine()
     {
         // Transition from Walking (which ends at the location where researcher comes in contact with cube1) to Idle. During this position, they are moved from that beginning location to the target location
+        
         Vector3 contactLocation = this.transform.position;
         Quaternion contactRotation = this.transform.rotation;
         Vector3 targetLocation = originalPosition;
@@ -74,9 +76,28 @@ public class ResearcherBehaviour : MonoBehaviour
         float transitionDuration = idleDuration;
         while (timer < transitionDuration)
         {
+           if(timer >= 0.5)
+            {
+                LineRenderers[0].GetComponent<LineRenderer>().enabled = true;
+
+                if(timer >= 1.5)
+                {
+                    LineRenderers[1].GetComponent<LineRenderer>().enabled = true;
+                    LineRenderers[2].GetComponent<LineRenderer>().enabled = true;
+
+                    if(timer >= 2.5)
+                    {
+                        LineRenderers[3].GetComponent<LineRenderer>().enabled = true;
+                        LineRenderers[4].GetComponent<LineRenderer>().enabled = true;
+                    }
+                }
+
+            }
+            
             this.transform.position = Vector3.Lerp(contactLocation, targetLocation, timer / transitionDuration);
             this.transform.rotation = Quaternion.Lerp(contactRotation, targetRotation, timer);
             timer += Time.deltaTime;
+
             yield return null;
         }
         this.transform.position = targetLocation;
@@ -89,7 +110,6 @@ public class ResearcherBehaviour : MonoBehaviour
     {
         // If animation is configured to have exit time, put that duration here.
         // yield return new WaitForSeconds(1.0f);
-
         float idleToJumpAnimationTransitionDuration = 0.25f;
         Vector3 enterPosition = this.transform.position;
         Vector3 endPosition = enterPosition + Vector3.down;
@@ -97,6 +117,12 @@ public class ResearcherBehaviour : MonoBehaviour
         float timer = 0f;
         while (timer < idleToJumpAnimationTransitionDuration)
         {
+            LineRenderers[0].GetComponent<LineRenderer>().enabled = false;
+            LineRenderers[1].GetComponent<LineRenderer>().enabled = false;
+            LineRenderers[2].GetComponent<LineRenderer>().enabled = false;
+            LineRenderers[3].GetComponent<LineRenderer>().enabled = false;
+            LineRenderers[4].GetComponent<LineRenderer>().enabled = false;
+            
             this.transform.position = Vector3.Lerp(enterPosition, endPosition, timer / idleToJumpAnimationTransitionDuration);
             timer += Time.deltaTime;
             yield return null;

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 482650133597750289}
   - component: {fileID: 3929159832095657436}
   m_Layer: 0
-  m_Name: Line (4)
+  m_Name: OuterLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -153,7 +153,7 @@ GameObject:
   - component: {fileID: 4125308456776031513}
   - component: {fileID: 8293078142416890992}
   m_Layer: 0
-  m_Name: Line (3)
+  m_Name: OuterRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -332,7 +332,7 @@ GameObject:
   - component: {fileID: 1185342985165333144}
   - component: {fileID: 5146313515971708740}
   m_Layer: 0
-  m_Name: Line (2)
+  m_Name: InnerLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -474,7 +474,7 @@ GameObject:
   - component: {fileID: 911168686861352431}
   - component: {fileID: 5137956256995318585}
   m_Layer: 0
-  m_Name: Line (1)
+  m_Name: InnerRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -616,7 +616,7 @@ GameObject:
   - component: {fileID: 7002427338334116258}
   - component: {fileID: 2974196768866635920}
   m_Layer: 0
-  m_Name: Line
+  m_Name: Center
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
