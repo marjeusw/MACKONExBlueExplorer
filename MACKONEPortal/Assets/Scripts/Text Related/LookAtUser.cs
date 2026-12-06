@@ -9,7 +9,7 @@ public class LookAtUser : MonoBehaviour
         {
             if (playerCamera == null) return;
 
-            transform.LookAt(playerCamera.position);
+        transform.forward = (playerCamera.transform.position - this.transform.position)*-1; 
         }
     
 
