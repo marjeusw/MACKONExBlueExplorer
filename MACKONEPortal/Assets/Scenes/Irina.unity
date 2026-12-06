@@ -1619,6 +1619,10 @@ PrefabInstance:
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[1].Rotation.value.z
       value: -0.4351572
       objectReference: {fileID: 0}
+    - target: {fileID: 5543739899987528355, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
+      propertyPath: playerCamera
+      value: 
+      objectReference: {fileID: 1560762593}
     - target: {fileID: 5763589039330243331, guid: ecd06bf6c48629547b9eab0ed8c8c013, type: 3}
       propertyPath: m_MaxSpeed
       value: 5.9330707
@@ -4564,6 +4568,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1226123983}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &549431295 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4840119680281346896, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+  m_PrefabInstance: {fileID: 2094992569}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &549431299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549431295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c51a3ec5460de7478fc44e4d2220847, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LookAtUser
+  playerCamera: {fileID: 1560762593}
 --- !u!1 &549910010
 GameObject:
   m_ObjectHideFlags: 0
@@ -12866,6 +12888,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8155615288851540475, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 1837578363}
   m_SourcePrefab: {fileID: 100100000, guid: a893c1c9e62620c409d20323100e9473, type: 3}
 --- !u!1 &1053662303
 GameObject:
@@ -20361,6 +20386,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1915253855}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1837578359 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+  m_PrefabInstance: {fileID: 1052214961}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1837578363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837578359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c51a3ec5460de7478fc44e4d2220847, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LookAtUser
+  playerCamera: {fileID: 1560762593}
 --- !u!1 &1850554508
 GameObject:
   m_ObjectHideFlags: 0
@@ -23671,6 +23714,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1989494497869865320, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4840119680281346896, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 549431299}
   m_SourcePrefab: {fileID: 100100000, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
 --- !u!1 &2108590947
 GameObject:
