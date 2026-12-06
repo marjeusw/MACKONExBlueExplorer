@@ -11436,7 +11436,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
+  - {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11562,9 +11562,9 @@ MonoBehaviour:
   m_RebuildFrequency: 30
   m_UpdateColliders: 1
   m_Sides: 8
-  m_SegmentsPerUnit: 7
+  m_SegmentsPerUnit: 4
   m_Capped: 0
-  m_Radius: 1
+  m_Radius: 0.2
   m_Range: {x: 0, y: 1}
   m_FlipNormals: 0
   m_Shape:
@@ -12839,10 +12839,10 @@ PrefabInstance:
     - target: {fileID: 4180507020868692628, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
+      objectReference: {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
     - target: {fileID: 4445550887610570559, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_MaxSpeed
-      value: 1.7088516
+      value: 1.7031475
       objectReference: {fileID: 0}
     - target: {fileID: 5340457713072322917, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_Name
@@ -24268,7 +24268,7 @@ PrefabInstance:
     - target: {fileID: 2529392052269736662, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 45f2c8c5aea49674cb5c064c06b7ee20, type: 2}
+      objectReference: {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
     - target: {fileID: 3556605021154920835, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_IsActive
       value: 1
