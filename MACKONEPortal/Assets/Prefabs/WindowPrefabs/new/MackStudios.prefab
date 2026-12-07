@@ -7124,7 +7124,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 2051120308429335045}
   light: {fileID: 2167192512974031748}
-  windowTime: 13
+  windowTime: 19
   windowGrowAnimator: {fileID: 7921433028930274416}
   windowRootObject: {fileID: 3026801240444614501}
   shrinkAnimationDuration: 1
@@ -10409,6 +10409,9 @@ MonoBehaviour:
   horizontalScatter: 40
   verticalScatter: 25
   depthScatter: 30
+  OnEndOfAnimationCorountine:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &3677685637108230819
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11768,6 +11771,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8042202537009965073, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8161069440475366072}
+    - targetCorrespondingSourceObject: {fileID: 8042202537009965073, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6981750576504455911}
     - targetCorrespondingSourceObject: {fileID: 6708010577594877090, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6527264025910278192}
@@ -11984,7 +11990,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8307167862644727553}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8dc7053443a354f4eac939c38d9c2ef1, type: 3}
   m_Name: 
@@ -11992,6 +11998,20 @@ MonoBehaviour:
   splineExtrude: {fileID: 2403255205073668826}
   rangeExtrudeSpeed: 15
   delay: 1.4
+--- !u!114 &6981750576504455911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8307167862644727553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb080b32782b264d8682d36da51844a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DelayUntilText
+  krisiTMPScatterReveal: {fileID: 4395928528197565407}
+  mySplineRangeController: {fileID: 8161069440475366072}
 --- !u!4 &8858205192607112607 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7367311755038272143, guid: b1242d4ce642bcb4780f5497dd74e1b7, type: 3}

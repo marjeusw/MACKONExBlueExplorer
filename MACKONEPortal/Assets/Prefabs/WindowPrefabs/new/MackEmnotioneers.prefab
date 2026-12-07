@@ -136,6 +136,9 @@ MonoBehaviour:
   horizontalScatter: 40
   verticalScatter: 25
   depthScatter: 30
+  OnEndOfAnimationCorountine:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &5386358791036381924
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7016,6 +7019,7 @@ GameObject:
   - component: {fileID: 6537456210261842475}
   - component: {fileID: 346446495564878154}
   - component: {fileID: 1997839872912088103}
+  - component: {fileID: 937047963442983277}
   m_Layer: 0
   m_Name: NewEmotioneersSpline
   m_TagString: Untagged
@@ -7515,7 +7519,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5262091178830149529}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8dc7053443a354f4eac939c38d9c2ef1, type: 3}
   m_Name: 
@@ -7523,6 +7527,20 @@ MonoBehaviour:
   splineExtrude: {fileID: 346446495564878154}
   rangeExtrudeSpeed: 15
   delay: 1.4
+--- !u!114 &937047963442983277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5262091178830149529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb080b32782b264d8682d36da51844a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DelayUntilText
+  krisiTMPScatterReveal: {fileID: 1839224909258728677}
+  mySplineRangeController: {fileID: 1997839872912088103}
 --- !u!1 &5268385672302684868
 GameObject:
   m_ObjectHideFlags: 0
@@ -12474,7 +12492,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 2770665114189275471}
   light: {fileID: 733062057556280091}
-  windowTime: 15
+  windowTime: 19
   windowGrowAnimator: {fileID: 6297028150483376784}
   windowRootObject: {fileID: 4195102086513243379}
   shrinkAnimationDuration: 1

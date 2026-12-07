@@ -6845,7 +6845,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 2780642955298666817}
   light: {fileID: 221121441170462841}
-  windowTime: 15
+  windowTime: 19
   windowGrowAnimator: {fileID: 4103043400140970618}
   windowRootObject: {fileID: 4613230733707176998}
   shrinkAnimationDuration: 1
@@ -14066,6 +14066,9 @@ MonoBehaviour:
   horizontalScatter: 40
   verticalScatter: 25
   depthScatter: 30
+  OnEndOfAnimationCorountine:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &665050335812215152
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15546,6 +15549,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6336327492242453080, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 879679787046380408}
+    - targetCorrespondingSourceObject: {fileID: 6336327492242453080, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 933995062025683322}
     - targetCorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7374539916277633614}
@@ -15578,7 +15584,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6393612392409951472}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8dc7053443a354f4eac939c38d9c2ef1, type: 3}
   m_Name: 
@@ -15586,6 +15592,20 @@ MonoBehaviour:
   splineExtrude: {fileID: 8261539408377840149}
   rangeExtrudeSpeed: 15
   delay: 1.4
+--- !u!114 &933995062025683322
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6393612392409951472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb080b32782b264d8682d36da51844a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DelayUntilText
+  krisiTMPScatterReveal: {fileID: 2260614947103190985}
+  mySplineRangeController: {fileID: 879679787046380408}
 --- !u!1 &6662667548515806878 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
@@ -18907,7 +18927,7 @@ MonoBehaviour:
   portalOne: {fileID: 6393612392409951472}
   portalTwo: {fileID: 6393612392409951472}
   tracks: {fileID: 6393612392409951472}
-  delayrc: 0.5
+  delayrc: 2
 --- !u!114 &8230066741098644958 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}

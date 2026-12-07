@@ -1650,6 +1650,9 @@ MonoBehaviour:
   horizontalScatter: 40
   verticalScatter: 25
   depthScatter: 30
+  OnEndOfAnimationCorountine:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1158921510642351461
 GameObject:
   m_ObjectHideFlags: 0
@@ -3842,7 +3845,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 8682451896796523788}
   light: {fileID: 5144561358278330258}
-  windowTime: 15
+  windowTime: 19
   windowGrowAnimator: {fileID: 7457871681620905310}
   windowRootObject: {fileID: 5340457713072322917}
   shrinkAnimationDuration: 1
@@ -17881,6 +17884,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6980121391554293066, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 540089364871742131}
+    - targetCorrespondingSourceObject: {fileID: 6980121391554293066, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7153846541783749508}
     - targetCorrespondingSourceObject: {fileID: 157988664587837720, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 636587876742755925}
@@ -17973,7 +17979,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2932894694505894227}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8dc7053443a354f4eac939c38d9c2ef1, type: 3}
   m_Name: 
@@ -17981,6 +17987,20 @@ MonoBehaviour:
   splineExtrude: {fileID: 5902377109929281108}
   rangeExtrudeSpeed: 15
   delay: 1.4
+--- !u!114 &7153846541783749508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2932894694505894227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb080b32782b264d8682d36da51844a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DelayUntilText
+  krisiTMPScatterReveal: {fileID: 3300250814927642791}
+  mySplineRangeController: {fileID: 540089364871742131}
 --- !u!4 &3863341564288366356 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9074959871647730445, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}

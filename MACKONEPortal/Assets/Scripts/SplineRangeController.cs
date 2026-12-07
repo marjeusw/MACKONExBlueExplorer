@@ -9,6 +9,15 @@ public class SplineRangeController : MonoBehaviour
     public float delay;
     private float currentTime;
 
+    /// <summary>
+    /// Awake is called when the script instance is being loaded.
+    /// </summary>
+    private void Awake()
+    {
+        splineExtrude.Range = new Vector2(0, 0);
+        splineExtrude.Rebuild();
+    }
+
     void OnEnable()
     {
         StartCoroutine(Appear());
@@ -38,5 +47,12 @@ public class SplineRangeController : MonoBehaviour
             splineExtrude.Rebuild();
             yield return null;
         }
+    }
+
+    void OnDisable()
+    {
+        StopAllCoroutines();
+        splineExtrude.Range = new Vector2(0, 0);
+        splineExtrude.Rebuild();
     }
 }

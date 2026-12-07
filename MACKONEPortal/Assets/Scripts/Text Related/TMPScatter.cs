@@ -2,6 +2,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class TMPScatteredReveal : MonoBehaviour
 {
@@ -16,6 +17,10 @@ public class TMPScatteredReveal : MonoBehaviour
     [SerializeField] private float horizontalScatter = 40f;
     [SerializeField] private float verticalScatter = 25f;
     [SerializeField] private float depthScatter = 30f;
+
+    [Header("Events")]
+    //Irina addition for the DelayUntilText script that subscribes to the event at the end of the animation corountine
+    [HideInInspector] public UnityEvent OnEndOfAnimationCorountine = new();
 
     private Vector3[][] originalVertices;
     private Color32[][] originalColors;
@@ -132,6 +137,9 @@ public class TMPScatteredReveal : MonoBehaviour
 
         // Restore exact original positions and colors
         UpdateTextMesh(1f, scatterOffsets);
+
+        //notify the script that handles spline and rollercoaster delay
+        OnEndOfAnimationCorountine.Invoke();
 
         animationCoroutine = null;
     }
