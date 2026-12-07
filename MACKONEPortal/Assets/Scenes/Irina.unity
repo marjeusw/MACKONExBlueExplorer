@@ -20570,7 +20570,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ObjectFunctions
   animator: {fileID: 1581272400}
   firstOpenObject: {fileID: 335198110}
-  finalCracksDelay: 16
+  finalCracksDelay: 20
   CracksRollerCoaster: {fileID: 95586948}
   openDelay: 1.5
   audio1: {fileID: 0}
