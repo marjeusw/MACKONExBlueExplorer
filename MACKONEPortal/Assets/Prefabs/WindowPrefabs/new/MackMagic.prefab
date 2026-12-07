@@ -17889,6 +17889,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6980121391554293066, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7153846541783749508}
+    - targetCorrespondingSourceObject: {fileID: 3911095457466990371, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5132074172583735567}
+    - targetCorrespondingSourceObject: {fileID: 3911095457466990371, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3615031196474826040}
     - targetCorrespondingSourceObject: {fileID: 157988664587837720, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 636587876742755925}
@@ -18137,6 +18143,47 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dab5c7d4c32e743048dfca98e2d5914f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineContainer
+--- !u!1 &9091329331260719930 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3911095457466990371, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
+  m_PrefabInstance: {fileID: 5219077420582452249}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &5132074172583735567
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9091329331260719930}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b80f83f7e40ad8f4ba60b698d1fd1323, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3615031196474826040
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9091329331260719930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dcc0e3ae0523a4694d41abc9a481aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  krisiTMPScatterReveal: {fileID: 3300250814927642791}
+  thisCrackAnimator: {fileID: 5132074172583735567}
 --- !u!1001 &5498414615421445999
 PrefabInstance:
   m_ObjectHideFlags: 0
