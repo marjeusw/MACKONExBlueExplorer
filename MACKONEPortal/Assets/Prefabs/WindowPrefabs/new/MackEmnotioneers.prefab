@@ -2426,7 +2426,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4715e457c4dde4643b5cba922b7e0bb7, type: 2}
+  - {fileID: 2100000, guid: 708f63758aa6497409a61da3d1ff8768, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12493,6 +12493,7 @@ MonoBehaviour:
   lightParent: {fileID: 2770665114189275471}
   light: {fileID: 733062057556280091}
   windowTime: 19
+  lockDelay: 4
   windowGrowAnimator: {fileID: 6297028150483376784}
   windowRootObject: {fileID: 4195102086513243379}
   shrinkAnimationDuration: 1
@@ -15361,7 +15362,7 @@ PrefabInstance:
     - target: {fileID: -7635826562936255635, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b5439bc7ffe8d8a439e4b9fffeb41ec9, type: 2}
+      objectReference: {fileID: 2100000, guid: 9b8add72bea842041b837dbdc2146506, type: 2}
     - target: {fileID: 919132149155446097, guid: 59867093635628c41b9ddef7db232378, type: 3}
       propertyPath: m_Name
       value: EmotionalCrack1
@@ -16553,7 +16554,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4118dbf1789491249bc101867bc5094c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b5439bc7ffe8d8a439e4b9fffeb41ec9, type: 2}
+      objectReference: {fileID: 2100000, guid: 9b8add72bea842041b837dbdc2146506, type: 2}
     - target: {fileID: 919132149155446097, guid: 4118dbf1789491249bc101867bc5094c, type: 3}
       propertyPath: m_Name
       value: crack closed

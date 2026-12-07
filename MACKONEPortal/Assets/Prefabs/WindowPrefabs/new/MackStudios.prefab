@@ -5188,7 +5188,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: eaedc6d9696e5de4a8e3e4f8b859f221, type: 2}
+  - {fileID: 2100000, guid: 04792e5118809754da3dcefa78c47775, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7125,6 +7125,7 @@ MonoBehaviour:
   lightParent: {fileID: 2051120308429335045}
   light: {fileID: 2167192512974031748}
   windowTime: 19
+  lockDelay: 4
   windowGrowAnimator: {fileID: 7921433028930274416}
   windowRootObject: {fileID: 3026801240444614501}
   shrinkAnimationDuration: 1
@@ -12271,7 +12272,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4118dbf1789491249bc101867bc5094c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b5439bc7ffe8d8a439e4b9fffeb41ec9, type: 2}
+      objectReference: {fileID: 2100000, guid: 9b8add72bea842041b837dbdc2146506, type: 2}
     - target: {fileID: 919132149155446097, guid: 4118dbf1789491249bc101867bc5094c, type: 3}
       propertyPath: m_Name
       value: crack closed

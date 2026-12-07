@@ -3216,7 +3216,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &335198111
 Transform:
   m_ObjectHideFlags: 0
@@ -12720,7 +12720,7 @@ MeshRenderer:
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!33 &925774993
 MeshFilter:
-  m_ObjectHideFlags: 8
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -14357,15 +14357,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8155615288851540475, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 1127947885117329509, guid: a893c1c9e62620c409d20323100e9473, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1837578363}
-    - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: a893c1c9e62620c409d20323100e9473, type: 3}
 --- !u!1 &1053662303
 GameObject:
@@ -18193,7 +18187,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 76ae1d55020e6d645ac066cb44d220f3, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.22
+  m_Volume: 0.075
   m_Pitch: 1
   Loop: 1
   Mute: 0
