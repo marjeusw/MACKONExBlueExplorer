@@ -67,6 +67,9 @@ public class ObjectFunctions : MonoBehaviour
     //to reset researcherspline
     private ResearcherBehaviour researcher;
 
+    //for the mackOne thingy
+    [SerializeField] private GameObject MackOneObject;
+
 
 
     private void Awake()
@@ -382,7 +385,25 @@ public class ObjectFunctions : MonoBehaviour
     //}
 
    
+    public void DisableMackOne()
+    {
+        //waits til it plays audio
+        StartCoroutine(DelayMackOneDisappearance());
+    }
 
+    private IEnumerator DelayMackOneDisappearance()
+    {
+        yield return new WaitForSeconds(2f);
+        MackOneObject.SetActive(false);
+
+        foreach (DoorGazeBehaviour door in allWindows)
+        {
+            if (door != null)
+            {
+                door.ResetWindowState();
+            }
+        }
+    }
 
 
     public void ResetRollerCoaster()
@@ -468,7 +489,8 @@ public class ObjectFunctions : MonoBehaviour
         {
             if (door != null)
             {
-                door.ResetWindowState();
+                //door.ResetWindowState();
+                door.ShrinkAndDisableWindow();
             }
         }
 
@@ -484,6 +506,9 @@ public class ObjectFunctions : MonoBehaviour
         ambientAudio.SetActive(true);
 
         //Debug.Log("Everythings Resettt");
+
+        //reset mackonelogo
+        MackOneObject.SetActive(true);
     }
 
 }
