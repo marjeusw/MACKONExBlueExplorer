@@ -11817,8 +11817,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.693806, y: 1.1611999, z: 3.3962069}
-  m_Center: {x: -0.02654875, y: 0.6602877, z: -0.012928246}
+  m_Size: {x: 2.693806, y: 0.9572609, z: 3.3962069}
+  m_Center: {x: -0.026548706, y: 2.6594691, z: -0.012928247}
 --- !u!95 &2545885993974573788
 Animator:
   serializedVersion: 7

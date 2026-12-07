@@ -6845,7 +6845,7 @@ MonoBehaviour:
   secondsUntilDoorClose: 0
   lightParent: {fileID: 2780642955298666817}
   light: {fileID: 221121441170462841}
-  windowTime: 19
+  windowTime: 20
   lockDelay: 4
   windowGrowAnimator: {fileID: 4103043400140970618}
   windowRootObject: {fileID: 4613230733707176998}
@@ -15724,8 +15724,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.2979536, y: 2.0662842, z: 3.2979536}
-  m_Center: {x: 0.0000009737527, y: 2.1740286, z: 0.0000012171915}
+  m_Size: {x: 3.2979536, y: 2.5458825, z: 3.2979536}
+  m_Center: {x: 0.0000009737532, y: 4.683876, z: 0.0000012171913}
 --- !u!95 &1530042240540470808
 Animator:
   serializedVersion: 7
@@ -19195,7 +19195,7 @@ MonoBehaviour:
   portalOne: {fileID: 6393612392409951472}
   portalTwo: {fileID: 6393612392409951472}
   tracks: {fileID: 6393612392409951472}
-  delayrc: 2
+  delayrc: 6
 --- !u!1 &9120243796847521273 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1480466337367340745, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}

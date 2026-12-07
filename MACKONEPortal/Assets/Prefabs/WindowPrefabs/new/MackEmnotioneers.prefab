@@ -16284,8 +16284,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 2.9994538, y: 1.5485257, z: 2.7801852}
-  m_Center: {x: 0.23929653, y: 0.958209, z: 0.15375564}
+  m_Size: {x: 3.5773375, y: 0.96007466, z: 2.7801852}
+  m_Center: {x: -0.04964531, y: 2.442219, z: 0.1537556}
 --- !u!95 &4749925185304669746
 Animator:
   serializedVersion: 7
