@@ -117,7 +117,7 @@ public class StudioLoader : MonoBehaviour
         if (windowAudio != null)
         {
 
-            windowAudio.Play();
+            //windowAudio.Play();
             //enable ambient audio source
             objectManager.ambientAudio.SetActive(true);
         }

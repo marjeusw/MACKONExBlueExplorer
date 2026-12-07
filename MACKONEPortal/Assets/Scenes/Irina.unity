@@ -27016,7 +27016,7 @@ PrefabInstance:
       objectReference: {fileID: 8394195509016521569}
     - target: {fileID: 5113685611723341555, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: closingSoundDelay
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5567976879846119525, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_IsActive
