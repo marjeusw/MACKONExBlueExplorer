@@ -11852,7 +11852,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7f3b03f0f9183d45858928ab216cb0d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayCrackAnimation
-  rollercoasterSplineAnimate: {fileID: 5763589039330243331}
+  mySplineExtrude: {fileID: 2403255205073668826}
   thisAnimator: {fileID: 2545885993974573788}
 --- !u!114 &2403255205073668826 stripped
 MonoBehaviour:
@@ -13047,17 +13047,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed863b7a0b8e7504d81451d1430fad40, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TriggerForwarder
---- !u!114 &5763589039330243331 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
-  m_PrefabInstance: {fileID: 6327912115408891373}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7113020802726245669}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
 --- !u!1 &7113020802726245669 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3848260121387882696, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
