@@ -19320,6 +19320,8 @@ MonoBehaviour:
   rcObject2: {fileID: 0}
   rcObject3: {fileID: 0}
   rcObject4: {fileID: 0}
+  sparkle: {fileID: 8300000, guid: 3e742d76eff75794689a6bbaa168a2fd, type: 3}
+  isDisableingLogo: 0
   rcDelay: 7
   pointerScript: {fileID: 925774989}
   ambientAudio: {fileID: 927707874}

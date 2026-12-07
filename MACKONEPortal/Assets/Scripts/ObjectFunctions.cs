@@ -46,7 +46,8 @@ public class ObjectFunctions : MonoBehaviour
     public GameObject rcObject3;
     public GameObject rcObject4;
 
-   
+    public AudioClip sparkle;
+    public bool isDisableingLogo;
 
     [SerializeField] private float rcDelay = 7.0f;
 
@@ -389,15 +390,20 @@ public class ObjectFunctions : MonoBehaviour
    
     public void DisableMackOne()
     {
+        if (!isDisableingLogo)
+        {
+            StartCoroutine(DelayMackOneDisappearance());
+            isDisableingLogo = true;
+        }
         //waits til it plays audio
-        StartCoroutine(DelayMackOneDisappearance());
+        
     }
 
     private IEnumerator DelayMackOneDisappearance()
     {
         yield return new WaitForSeconds(2f);
-
-        animator.Play("mackClose", 0, 0f);
+        AudioSource.PlayClipAtPoint(sparkle,MackOneObject.transform.position);
+        animator.Play("mackClose");
         yield return new WaitForSeconds(4f);
 
         MackOneObject.SetActive(false);
@@ -409,6 +415,7 @@ public class ObjectFunctions : MonoBehaviour
                 door.ResetWindowState();
             }
         }
+        isDisableingLogo = false;
     }
 
 
@@ -443,7 +450,7 @@ public class ObjectFunctions : MonoBehaviour
         windowIsOpen = false;
         openStudioNumber = -1;
         currentStudio = 1;
-
+        isDisableingLogo = false;
         ResetResearcher(); //gotta reset him here so animation works again when turning on the window
 
 
