@@ -25,7 +25,11 @@ public class RaycastGazeInteractor : MonoBehaviour
     //for just the final cracks sound
     [SerializeField] private SignalChannel FinalCracksChannel;
 
+    [SerializeField] private SignalChannel MackOneLogoChannel;
+
     bool crackAudioCalled = false;
+
+    bool logoAudioCalled = false;
 
     // --------- NEW KRISI ADDITION ----------
 
@@ -56,6 +60,8 @@ public class RaycastGazeInteractor : MonoBehaviour
         CheckPhotoFrames();
 
         CheckForFinalCrack();
+
+        CheckForMackLogo();
     }
 
     public void CheckRaycast() //made it public so we can reference it easier (no idea if we need to tho)
@@ -194,21 +200,21 @@ public class RaycastGazeInteractor : MonoBehaviour
 
     public void CheckForFinalCrack()
     {
-        RaycastHit hithit;
-        // Does the ray intersect any objects excluding the player layer
-        if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hithit, Mathf.Infinity, portalMask))
+        RaycastHit hithithit;
+        //is the ray intersecting any objects excluding player layer
+        if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hithithit, Mathf.Infinity, portalMask))
         {
-            Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hithit.distance, Color.red);
+            Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hithithit.distance, Color.red);
 
 
             //checks if hit object has signal receiver
-            SignalReceiver crack = hithit.collider.GetComponentInParent<SignalReceiver>();
+            SignalReceiver crack = hithithit.collider.GetComponentInParent<SignalReceiver>();
 
             if (crack != null && crack.Channel == FinalCracksChannel)
             {
                 if (!crackAudioCalled)
                 {
-                    //call audio (play)
+                    //calls audio
                     crack.OnReceive();
                     crackAudioCalled = true;
 
@@ -226,6 +232,42 @@ public class RaycastGazeInteractor : MonoBehaviour
         }
         
         
+    }
+
+    public void CheckForMackLogo()
+    {
+        RaycastHit hithit;
+        //is ray intersecting any objects excluding player layer
+        if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hithit, Mathf.Infinity, portalMask))
+        {
+            Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hithit.distance, Color.red);
+
+
+            //checks if hit object has signal receiver
+            SignalReceiver logo = hithit.collider.GetComponentInParent<SignalReceiver>();
+
+            if (logo != null && logo.Channel == MackOneLogoChannel)
+            {
+                if (!crackAudioCalled)
+                {
+                    //call audio (play)
+                    logo.OnReceive();
+                    logoAudioCalled = true;
+
+                }
+            }
+            else
+            {
+                logoAudioCalled = false;
+            }
+        }
+        else
+        {
+            //resets when looking away so can trigger again next time
+            logoAudioCalled = false;
+        }
+
+
     }
 }
 

@@ -225,7 +225,7 @@ public class DoorGazeBehaviour : MonoBehaviour
         windowsLocked = false; //for the final cracks lock windows
 
         StopAllCoroutines(); //no delayed animations and stuffs
-
+        //do function where 
         //for the grow window animation enable window prefab again and reset animator
         if (windowRootObject != null)
         {
