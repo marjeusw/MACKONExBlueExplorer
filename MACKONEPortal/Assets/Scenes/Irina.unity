@@ -19303,6 +19303,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8bba883dc78f4e4d86582d314cb36ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectFunctions
+  animator: {fileID: 1581272400}
   firstOpenObject: {fileID: 335198110}
   finalCracksDelay: 16
   CracksRollerCoaster: {fileID: 95586948}

@@ -15,6 +15,8 @@ public class ObjectFunctions : MonoBehaviour
     private bool windowIsOpen = false;
     private int openStudioNumber = -1;
 
+    [SerializeField] private Animator animator;
+
     private int currentStudio = 1;
 
     [SerializeField] private GameObject firstOpenObject;
@@ -394,6 +396,10 @@ public class ObjectFunctions : MonoBehaviour
     private IEnumerator DelayMackOneDisappearance()
     {
         yield return new WaitForSeconds(2f);
+
+        animator.Play("mackClose", 0, 0f);
+        yield return new WaitForSeconds(4f);
+
         MackOneObject.SetActive(false);
 
         foreach (DoorGazeBehaviour door in allWindows)
