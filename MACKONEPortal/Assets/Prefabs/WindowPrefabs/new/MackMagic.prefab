@@ -15538,7 +15538,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_MaxSpeed
-      value: 1.7031475
+      value: 2.13197
       objectReference: {fileID: 0}
     - target: {fileID: 3255707089801141054, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
       propertyPath: m_Layer
@@ -17318,75 +17318,75 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Position.x
-      value: 2.818
+      value: 3.1230001
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Position.y
-      value: 0.64699996
+      value: 0.65
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Position.z
-      value: 0.1879999
+      value: -0.26800013
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Position.x
-      value: 3.019
+      value: 3.6200001
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Position.y
-      value: 0.666
+      value: 0.66999996
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Position.z
-      value: 0.5209999
+      value: 0.07999992
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Position.x
-      value: 3.089
+      value: 3.88
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Position.y
-      value: 0.55399996
+      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Position.z
-      value: 1.0029999
+      value: 0.99999994
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Position.x
-      value: 2.9980001
+      value: 3.3600001
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Position.y
-      value: 0.663
+      value: 0.65999997
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Position.z
-      value: 1.5139999
+      value: 2.23
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Position.x
-      value: 2.829
+      value: 3.19
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Position.y
-      value: 0.621
+      value: 0.62
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Position.z
-      value: 1.918
+      value: 2.34
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Position.x
-      value: 2.38
+      value: 2.39
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Position.y
-      value: 0.6100001
+      value: 0.60999995
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Position.z
-      value: 1.9359999
+      value: 2.35
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[0].TangentIn.z
@@ -17438,31 +17438,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].TangentIn.z
-      value: -0.22734301
+      value: -0.23475039
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].TangentIn.z
-      value: -0.18064281
+      value: -0.26275948
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].TangentIn.z
-      value: -0.13390826
+      value: -0.21190017
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].TangentIn.z
-      value: -0.16300173
+      value: -0.32621723
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].TangentIn.z
-      value: -0.16560231
+      value: -0.23838812
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].TangentIn.z
-      value: -0.12435297
+      value: -0.08734986
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].TangentIn.z
-      value: -0.15839206
+      value: -0.24635604
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[0].TangentOut.z
@@ -17470,7 +17470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].TangentIn.z
-      value: -0.1680601
+      value: -0.2282388
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].TangentIn.z
@@ -17490,35 +17490,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].TangentOut.z
-      value: 0.22663769
+      value: 0.28250316
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].TangentOut.z
-      value: 0.13518761
+      value: 0.20338082
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].TangentOut.z
-      value: 0.15169814
+      value: 0.2669635
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].TangentOut.z
-      value: 0.1679167
+      value: 0.38469228
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].TangentOut.z
-      value: 0.15082516
+      value: 0.09356139
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].TangentOut.z
-      value: 0.12569714
+      value: 0.17198429
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].TangentOut.z
-      value: 0.17870952
+      value: 0.23855409
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].TangentOut.z
-      value: 0.16779079
+      value: 0.1990065
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].TangentOut.z
@@ -17578,131 +17578,131 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].Rotation.value.w
-      value: 0.7890397
+      value: 0.7017995
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].Rotation.value.x
-      value: 0.25377402
+      value: 0.27510393
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].Rotation.value.y
-      value: 0.55121976
+      value: 0.6530908
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[3].Rotation.value.z
-      value: -0.09577084
+      value: -0.07257899
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Rotation.value.w
-      value: 0.8929386
+      value: 0.75995046
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Rotation.value.x
-      value: 0.09780522
+      value: 0.10011461
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Rotation.value.y
-      value: 0.43822187
+      value: 0.64098704
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[4].Rotation.value.z
-      value: 0.032504078
+      value: 0.039850038
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Rotation.value.w
-      value: 0.9832976
+      value: 0.9515416
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Rotation.value.x
-      value: 0.05269994
+      value: 0.03719818
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Rotation.value.y
-      value: 0.1696929
+      value: 0.30309135
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[5].Rotation.value.z
-      value: 0.039405655
+      value: 0.03633992
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Rotation.value.w
-      value: 0.99963003
+      value: 0.9992023
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Rotation.value.x
-      value: 0.004609058
+      value: 0.010624703
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Rotation.value.y
-      value: -0.008292558
+      value: -0.031754274
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[6].Rotation.value.z
-      value: 0.025488652
+      value: 0.021762107
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Rotation.value.w
-      value: 0.98904437
+      value: 0.93916076
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Rotation.value.x
-      value: -0.031728763
+      value: 0.019485813
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Rotation.value.y
-      value: -0.14219297
+      value: -0.34135276
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[7].Rotation.value.z
-      value: 0.023782838
+      value: 0.032794937
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Rotation.value.w
-      value: 0.8842795
+      value: 0.80147314
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Rotation.value.x
-      value: 0.06410577
+      value: 0.07442768
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Rotation.value.y
-      value: -0.46025115
+      value: -0.5933013
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[8].Rotation.value.z
-      value: -0.045925
+      value: -0.009730596
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Rotation.value.w
-      value: -0.6937794
+      value: -0.5774121
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Rotation.value.x
-      value: 0.0028854383
+      value: 0.005029264
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Rotation.value.y
-      value: 0.7195741
+      value: 0.81617534
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[9].Rotation.value.z
-      value: -0.02957865
+      value: -0.020682555
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.w
-      value: -0.46559992
+      value: -0.3331382
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.x
-      value: -0.057799105
+      value: -0.06142195
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.y
-      value: 0.88310575
+      value: 0.94087476
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[10].Rotation.value.z
-      value: -0.00042881686
+      value: -0.0009851645
       objectReference: {fileID: 0}
     - target: {fileID: 3586201200467107122, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       propertyPath: m_Splines.Array.data[0].m_Knots.Array.data[11].Rotation.value.w
@@ -17870,9 +17870,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6980121391554293066, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 540089364871742131}
-    - targetCorrespondingSourceObject: {fileID: 6980121391554293066, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7296072257778730030}
     - targetCorrespondingSourceObject: {fileID: 157988664587837720, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}
       insertIndex: -1
       addedObject: {fileID: 636587876742755925}
@@ -17956,68 +17953,6 @@ MonoBehaviour:
   splineExtrude: {fileID: 5902377109929281108}
   rangeExtrudeSpeed: 15
   delay: 1.4
---- !u!114 &7296072257778730030
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2932894694505894227}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2b74686beb0670a4ea61325c0acf4411, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineInstantiate
-  m_Container: {fileID: 8766641223969530155}
-  m_ItemsToInstantiate:
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 42d11bcfb62604c43b4416643da8787a, type: 3}
-    probability: 0
-    Probability: 40
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 90af0ce454e35f04db43ead5a8a43eca, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 8daa441f72ffcf04ca42c12bec7b92ba, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 0e3ea26d81cf6344ca1fcecfaadd09ed, type: 3}
-    probability: 0
-    Probability: 40
-  m_Method: 1
-  m_Space: 0
-  m_Spacing: {x: 1, y: 1}
-  m_Up: 1
-  m_Forward: 2
-  m_PositionOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_RotationOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_ScaleOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_DeprecatedInstances: []
-  m_AutoRefresh: 1
-  m_Seed: 163635210
 --- !u!4 &3863341564288366356 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9074959871647730445, guid: 6f9b68d295de8e44ebb4940576c234ca, type: 3}

@@ -7016,7 +7016,6 @@ GameObject:
   - component: {fileID: 6537456210261842475}
   - component: {fileID: 346446495564878154}
   - component: {fileID: 1997839872912088103}
-  - component: {fileID: 2246757761312071448}
   m_Layer: 0
   m_Name: NewEmotioneersSpline
   m_TagString: Untagged
@@ -7524,68 +7523,6 @@ MonoBehaviour:
   splineExtrude: {fileID: 346446495564878154}
   rangeExtrudeSpeed: 15
   delay: 1.4
---- !u!114 &2246757761312071448
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5262091178830149529}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2b74686beb0670a4ea61325c0acf4411, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineInstantiate
-  m_Container: {fileID: 5811176665476421649}
-  m_ItemsToInstantiate:
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 42d11bcfb62604c43b4416643da8787a, type: 3}
-    probability: 0
-    Probability: 40
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 90af0ce454e35f04db43ead5a8a43eca, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 8daa441f72ffcf04ca42c12bec7b92ba, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 0e3ea26d81cf6344ca1fcecfaadd09ed, type: 3}
-    probability: 0
-    Probability: 40
-  m_Method: 1
-  m_Space: 0
-  m_Spacing: {x: 1, y: 1}
-  m_Up: 1
-  m_Forward: 2
-  m_PositionOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_RotationOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_ScaleOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_DeprecatedInstances: []
-  m_AutoRefresh: 1
-  m_Seed: 668742219
 --- !u!1 &5268385672302684868
 GameObject:
   m_ObjectHideFlags: 0

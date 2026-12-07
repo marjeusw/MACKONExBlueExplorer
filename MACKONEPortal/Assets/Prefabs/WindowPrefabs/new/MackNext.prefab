@@ -15546,9 +15546,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6336327492242453080, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 879679787046380408}
-    - targetCorrespondingSourceObject: {fileID: 6336327492242453080, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4567123558198836421}
     - targetCorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7374539916277633614}
@@ -15586,68 +15583,6 @@ MonoBehaviour:
   splineExtrude: {fileID: 8261539408377840149}
   rangeExtrudeSpeed: 15
   delay: 1.4
---- !u!114 &4567123558198836421
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6393612392409951472}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2b74686beb0670a4ea61325c0acf4411, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineInstantiate
-  m_Container: {fileID: 8362635567648349700}
-  m_ItemsToInstantiate:
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 42d11bcfb62604c43b4416643da8787a, type: 3}
-    probability: 0
-    Probability: 40
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 90af0ce454e35f04db43ead5a8a43eca, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 8daa441f72ffcf04ca42c12bec7b92ba, type: 3}
-    probability: 0
-    Probability: 10
-  - prefab: {fileID: 0}
-    Prefab: {fileID: 8408007453986803470, guid: 0e3ea26d81cf6344ca1fcecfaadd09ed, type: 3}
-    probability: 0
-    Probability: 40
-  m_Method: 1
-  m_Space: 0
-  m_Spacing: {x: 1, y: 1}
-  m_Up: 1
-  m_Forward: 2
-  m_PositionOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_RotationOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_ScaleOffset:
-    setup: 0
-    min: {x: 0, y: 0, z: 0}
-    max: {x: 0, y: 0, z: 0}
-    randomX: 0
-    randomY: 0
-    randomZ: 0
-    space: 0
-  m_DeprecatedInstances: []
-  m_AutoRefresh: 1
-  m_Seed: 563709820
 --- !u!1 &6662667548515806878 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
