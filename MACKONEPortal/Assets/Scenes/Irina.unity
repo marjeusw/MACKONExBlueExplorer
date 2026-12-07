@@ -14313,6 +14313,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5671307279528352193, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 5694725224803083003, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.19199985
@@ -14353,9 +14357,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8155615288851540475, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 1127947885117329509, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1837578363}
+    - targetCorrespondingSourceObject: {fileID: 8152220289450394139, guid: a893c1c9e62620c409d20323100e9473, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: a893c1c9e62620c409d20323100e9473, type: 3}
 --- !u!1 &1053662303
 GameObject:
