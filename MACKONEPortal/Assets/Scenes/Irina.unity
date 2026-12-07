@@ -16371,7 +16371,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: -352.043, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.025, y: 0.379}
+  m_AnchoredPosition: {x: 0.025, y: 0.817}
   m_SizeDelta: {x: 2.17, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1292669688
@@ -16460,7 +16460,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -4.5220194, w: 0}
+  m_margin: {x: 0, y: 0, z: -4.5220194, w: 3.4300966}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -16530,8 +16530,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7031a47212fa5a94497e4ee495668b21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingFrames
-  plusHeight: 0.07
-  minusHeight: -0.03
+  plusHeight: 0.39
+  minusHeight: 0.33
   movementSpeed: 0.04
 --- !u!1 &1295711819 stripped
 GameObject:

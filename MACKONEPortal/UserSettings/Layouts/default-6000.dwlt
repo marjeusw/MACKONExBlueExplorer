@@ -42,7 +42,7 @@ MonoBehaviour:
     x: 389
     y: 0
     width: 656
-    height: 635
+    height: 634
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 18}
@@ -96,7 +96,7 @@ MonoBehaviour:
     x: 1045
     y: 0
     width: 393
-    height: 635
+    height: 634
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 16}
@@ -122,7 +122,7 @@ MonoBehaviour:
     x: 0
     y: 0
     width: 1076
-    height: 306
+    height: 307
   m_MinSize: {x: 231, y: 276}
   m_MaxSize: {x: 10001, y: 10026}
   m_ActualView: {fileID: 21}
@@ -203,9 +203,9 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 635
+    y: 634
     width: 1438
-    height: 306
+    height: 307
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
@@ -229,7 +229,7 @@ MonoBehaviour:
     x: 1076
     y: 0
     width: 362
-    height: 306
+    height: 307
   m_MinSize: {x: 232, y: 276}
   m_MaxSize: {x: 10002, y: 10026}
   m_ActualView: {fileID: 26}
@@ -329,7 +329,7 @@ MonoBehaviour:
     x: 0
     y: 0
     width: 1438
-    height: 635
+    height: 634
   m_MinSize: {x: 300, y: 56}
   m_MaxSize: {x: 24288, y: 8096}
   vertical: 0
@@ -353,7 +353,7 @@ MonoBehaviour:
     x: 0
     y: 0
     width: 389
-    height: 635
+    height: 634
   m_MinSize: {x: 51, y: 76}
   m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 17}
@@ -723,7 +723,7 @@ MonoBehaviour:
     x: 1046
     y: 24
     width: 391
-    height: 609
+    height: 608
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -747,7 +747,7 @@ MonoBehaviour:
   m_ShowGizmos: 0
   m_TargetDisplay: 0
   m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-  m_TargetSize: {x: 391, y: 588}
+  m_TargetSize: {x: 391, y: 587}
   m_TextureFilterMode: 0
   m_TextureHideFlags: 61
   m_RenderIMGUI: 1
@@ -764,8 +764,8 @@ MonoBehaviour:
     vZoomLockedByDefault: 0
     m_HBaseRangeMin: -195.5
     m_HBaseRangeMax: 195.5
-    m_VBaseRangeMin: -294
-    m_VBaseRangeMax: 294
+    m_VBaseRangeMin: -293.5
+    m_VBaseRangeMax: 293.5
     m_HAllowExceedBaseRangeMin: 1
     m_HAllowExceedBaseRangeMax: 1
     m_VAllowExceedBaseRangeMin: 1
@@ -784,9 +784,9 @@ MonoBehaviour:
       x: 0
       y: 21
       width: 391
-      height: 588
+      height: 587
     m_Scale: {x: 1, y: 1}
-    m_Translation: {x: 195.5, y: 294}
+    m_Translation: {x: 195.5, y: 293.5}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
@@ -794,12 +794,12 @@ MonoBehaviour:
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
       x: -195.5
-      y: -294
+      y: -293.5
       width: 391
-      height: 588
+      height: 587
     m_MinimalGUI: 1
   m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 391, y: 609}
+  m_LastWindowPixelSize: {x: 391, y: 608}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 00000001000000000000y
@@ -830,7 +830,7 @@ MonoBehaviour:
     x: 0
     y: 24
     width: 388
-    height: 609
+    height: 608
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -910,7 +910,7 @@ MonoBehaviour:
     x: 390
     y: 24
     width: 654
-    height: 609
+    height: 608
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1413,9 +1413,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -0.7454518, y: 0.7975599, z: 4.621181}
+    m_Target: {x: -3.4347327, y: -8.678207, z: 24.595098}
     speed: 2
-    m_Value: {x: -3.5342426, y: -0.5765889, z: 1.1392866}
+    m_Value: {x: -0.7454518, y: 0.7975599, z: 4.621181}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1462,13 +1462,13 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.28059334, y: 0.11577929, z: -0.033897053, w: -0.9523561}
+    m_Target: {x: -0.21099676, y: 0.06477055, z: -0.013880181, w: -0.97553426}
     speed: 2
-    m_Value: {x: -0.18988109, y: 0.68475014, z: -0.19145134, w: -0.67720187}
+    m_Value: {x: -0.28059334, y: 0.11577929, z: -0.033897053, w: -0.9523561}
   m_Size:
-    m_Target: 3.6074305
+    m_Target: 13.744609
     speed: 2
-    m_Value: 3.3740206
+    m_Value: 3.6074305
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1768,7 +1768,7 @@ MonoBehaviour:
     x: 0
     y: 24
     width: 1075
-    height: 280
+    height: 281
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1820,9 +1820,9 @@ MonoBehaviour:
       m_rawData: 1099511690759
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511690593
-    - m_rawData: 1099511690594
-    - m_rawData: 1099511690595
+    - m_rawData: 1099511690624
+    - m_rawData: 1099511690625
+    - m_rawData: 1099511690626
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1856,9 +1856,9 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511690593
-    - m_rawData: 1099511690594
-    - m_rawData: 1099511690595
+    - m_rawData: 1099511690624
+    - m_rawData: 1099511690625
+    - m_rawData: 1099511690626
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2134,7 +2134,7 @@ MonoBehaviour:
     x: 1077
     y: 24
     width: 360
-    height: 280
+    height: 281
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -2186,9 +2186,9 @@ MonoBehaviour:
       m_rawData: 1099511690759
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511690593
-    - m_rawData: 1099511690594
-    - m_rawData: 1099511690595
+    - m_rawData: 1099511690624
+    - m_rawData: 1099511690625
+    - m_rawData: 1099511690626
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -2222,9 +2222,9 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511690593
-    - m_rawData: 1099511690594
-    - m_rawData: 1099511690595
+    - m_rawData: 1099511690624
+    - m_rawData: 1099511690625
+    - m_rawData: 1099511690626
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
