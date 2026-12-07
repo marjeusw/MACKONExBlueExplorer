@@ -24844,6 +24844,30 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.7675064
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -6.891152
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9912399
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.016679604
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.13095836
+      objectReference: {fileID: 0}
+    - target: {fileID: 1993099773361150562, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0039139125
+      objectReference: {fileID: 0}
     - target: {fileID: 2485341670710556420, guid: 866dec228bb10ed44a8fe6a34ca918fc, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -25409,27 +25433,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.640001
+      value: 5.9276
       objectReference: {fileID: 0}
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.4580045
+      value: 7.2286334
       objectReference: {fileID: 0}
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.10295364
+      value: 0.07514582
       objectReference: {fileID: 0}
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.002788202
+      value: 0.0032315264
       objectReference: {fileID: 0}
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.99461204
+      value: -0.996344
       objectReference: {fileID: 0}
     - target: {fileID: 36429610612322330, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.011834229
+      value: 0.040517405
       objectReference: {fileID: 0}
     - target: {fileID: 386676390059440163, guid: 5c82c20836ad5984b8c5018a29165f47, type: 3}
       propertyPath: m_Mesh
