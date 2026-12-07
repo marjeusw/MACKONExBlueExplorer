@@ -25,6 +25,9 @@ public class DoorGazeBehaviour : MonoBehaviour
     //for the final cracks turn off windows stuff
     public static bool windowsLocked = false;
 
+    //for the windowlock
+    [SerializeField] private float lockDelay = 4f;
+
     //forwindows growing and shrinking anim
     [Header("WindowGrowShrink settings")]
     [SerializeField] private Animator windowGrowAnimator;
@@ -207,6 +210,18 @@ public class DoorGazeBehaviour : MonoBehaviour
             //Debug.Log("Door closes.");
         }
 
+        StartCoroutine(UnlockWindowDelay());
+       
+    }
+
+    //to wait just a little before windows unlock again
+    private IEnumerator UnlockWindowDelay()
+    {
+        yield return new WaitForSeconds(lockDelay);
+       
+
+      
+
         isClosed = true; //only needs to happen once
 
         if (currentlyOpenDoor == this)
@@ -218,6 +233,8 @@ public class DoorGazeBehaviour : MonoBehaviour
         {
             studioLoader.OnDoorClosed(); //notifies StudioLoader
         }
+        Debug.Log("its still locked");
+
     }
 
     public void ResetWindowState()

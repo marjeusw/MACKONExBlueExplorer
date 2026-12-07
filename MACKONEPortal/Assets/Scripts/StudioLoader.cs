@@ -99,12 +99,16 @@ public class StudioLoader : MonoBehaviour
         if (objectManager != null)
         {
             objectManager.UnlockWindow(studioNumber);
+            
         }
 
         //plays the closing sound afdter delay
         StartCoroutine(PlayClosingSound());
 
     }
+
+
+   
 
     private IEnumerator PlayClosingSound()
     {
