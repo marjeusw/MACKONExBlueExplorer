@@ -13293,7 +13293,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: d755c254294543245ac3c96bb6e0594f, type: 2}
     - target: {fileID: 4445550887610570559, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_MaxSpeed
-      value: 1.7031475
+      value: 2.13197
       objectReference: {fileID: 0}
     - target: {fileID: 5340457713072322917, guid: a893c1c9e62620c409d20323100e9473, type: 3}
       propertyPath: m_Name

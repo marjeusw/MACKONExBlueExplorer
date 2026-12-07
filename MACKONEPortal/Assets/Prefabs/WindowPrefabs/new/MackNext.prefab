@@ -15552,6 +15552,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1530042240540470808}
+    - targetCorrespondingSourceObject: {fileID: 5990640747828277302, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 119990542724426796}
   m_SourcePrefab: {fileID: 100100000, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
 --- !u!4 &6286282331242034212 stripped
 Transform:
@@ -15631,6 +15634,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &119990542724426796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6662667548515806878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7f3b03f0f9183d45858928ab216cb0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayCrackAnimation
+  rollercoasterSplineAnimate: {fileID: 8230066741098644958}
+  thisAnimator: {fileID: 1530042240540470808}
 --- !u!114 &8261539408377840149 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9075710386720136381, guid: 56f59d2582459544c9e95328aac1ebff, type: 3}
@@ -18891,6 +18908,17 @@ MonoBehaviour:
   portalTwo: {fileID: 6393612392409951472}
   tracks: {fileID: 6393612392409951472}
   delayrc: 0.5
+--- !u!114 &8230066741098644958 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1742087367579885294, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
+  m_PrefabInstance: {fileID: 7645477346974784304}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6880925266539578360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
 --- !u!1 &9120243796847521273 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1480466337367340745, guid: 31b7b92032de37c4b9612e10c1fa90a2, type: 3}
